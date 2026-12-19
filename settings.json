@@ -1,0 +1,5 @@
+{
+  "phone_memory_mb": 1024,
+  "gpu": "auto",
+  "auto_sync": false
+}
